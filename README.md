@@ -1,6 +1,6 @@
 # QR Dine — Kitchen Display System (KDS)
 
-Real-time SSE Kitchen Display System with station filtering, per-item prep status updates, customer ping alerts, and adaptive Light/Dark/System Liquid Glass UI.
+Real-time SSE Kitchen Display System with Supabase Auth (login, signup, magic link & callback), station filtering, per-item prep status updates, customer ping alerts, and adaptive Light/Dark/System Liquid Glass UI.
 
 > Standalone build of `apps/kitchen` from the [qrdine_bd](https://github.com/MugdhoandMuntaha/qrdine_bd) monorepo. Includes bundled `@qrdine/ui` at `./packages/ui` so it installs and builds independently (e.g. on Vercel).
 
